@@ -1,6 +1,6 @@
 cask "tokenfootprint" do
-  version "0.1.0"
-  sha256 "07f8fb9970aa1063f8b6658431c921b8b0695cd56cd7ead90a24402f2196e4d3"
+  version "0.2.0"
+  sha256 "f6a122b9b7c102a78373828bb97372f1ba693a06819f9a2055da1914dc996569"
 
   url "https://github.com/Guldem/TokenFootprintBar/releases/download/v#{version}/TokenFootprint-macos.zip"
   name "TokenFootprint"
